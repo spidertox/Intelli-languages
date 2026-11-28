@@ -28,7 +28,7 @@
       "outdated": 0,
       "total": 8312,
       "path": "languages/ar/ar.json",
-      "commit": "f22a940a9203a36ca0f0b65699ae6928367715c2",
+      "commit": "8a62189ef6ffe403801a81c81dcd375895cef338",
       "updated": "2026-11-28",
       "size": 1410203,
       "sha256": "8a3151b4aacd1a856fbb51a205deb3b0e54ce593c2733c16ab9ad3f8a195e347"
@@ -54,7 +54,7 @@
       "outdated": 0,
       "total": 8312,
       "path": "languages/zh-Hans/zh-hans.json",
-      "commit": "f22a940a9203a36ca0f0b65699ae6928367715c2",
+      "commit": "8a62189ef6ffe403801a81c81dcd375895cef338",
       "updated": "2026-11-28",
       "size": 1193345,
       "sha256": "90bba1efe61585db8ff5c59a28085e3d0803a82119a9a8859e930aa96f77f3df"
@@ -80,7 +80,7 @@
       "outdated": 1,
       "total": 8312,
       "path": "languages/en/en-pirate-test.json",
-      "commit": "f22a940a9203a36ca0f0b65699ae6928367715c2",
+      "commit": "8a62189ef6ffe403801a81c81dcd375895cef338",
       "updated": "2026-11-28",
       "size": 778382,
       "sha256": "761fdc53b642c10cff7f80e3b6e320130579d070300599cdec5bfbd10a709367"
@@ -106,7 +106,7 @@
       "outdated": 0,
       "total": 8312,
       "path": "languages/ru/ru.json",
-      "commit": "f22a940a9203a36ca0f0b65699ae6928367715c2",
+      "commit": "8a62189ef6ffe403801a81c81dcd375895cef338",
       "updated": "2026-11-28",
       "size": 1274761,
       "sha256": "1b75da11b6dcf34d8e5bed72a830d2c45b8852a444410216f6e88681e04c191f"
@@ -132,7 +132,7 @@
       "outdated": 0,
       "total": 8312,
       "path": "languages/tr/turkish.json",
-      "commit": "f22a940a9203a36ca0f0b65699ae6928367715c2",
+      "commit": "8a62189ef6ffe403801a81c81dcd375895cef338",
       "updated": "2026-11-28",
       "size": 1125724,
       "sha256": "e8d126e3a080d5c60d4624e1c95adddc76eca1bf05b2d6c7bfbf133fe029ba76"
@@ -160,7 +160,7 @@
       "outdated": 0,
       "total": 8312,
       "path": "languages/vi/vi.json",
-      "commit": "f22a940a9203a36ca0f0b65699ae6928367715c2",
+      "commit": "8a62189ef6ffe403801a81c81dcd375895cef338",
       "updated": "2026-11-28",
       "size": 757812,
       "sha256": "698fab37c6a7a053c769b4eb8f788f948535de11ed1d1f03d61e2a32109589d2"
