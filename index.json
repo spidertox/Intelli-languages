@@ -4,7 +4,7 @@
   "repository": "spidertox/Intelli-languages",
   "english": {
     "texts": 8312,
-    "sha256": "7d4a7b07b2282c793d18a5fb52616051b9e2d38bf6fac6b45b4ed8fc2514128a"
+    "sha256": "02c48e654cc7b11c492f688b1a18ebba2ddf8988586e47d6b8ee36ee212811d8"
   },
   "languages": [
     {
@@ -25,7 +25,7 @@
       "based_on": "",
       "app_version": "2.0.5-beta.11",
       "translated": 8312,
-      "outdated": 0,
+      "outdated": 35,
       "total": 8312,
       "path": "languages/ar/ar.json",
       "commit": "8a62189ef6ffe403801a81c81dcd375895cef338",
@@ -51,7 +51,7 @@
       "based_on": "",
       "app_version": "2.0.5-beta.11",
       "translated": 8312,
-      "outdated": 0,
+      "outdated": 35,
       "total": 8312,
       "path": "languages/zh-Hans/zh-hans.json",
       "commit": "8a62189ef6ffe403801a81c81dcd375895cef338",
@@ -77,7 +77,7 @@
       "based_on": "",
       "app_version": "2.0.5-beta.5",
       "translated": 4829,
-      "outdated": 1,
+      "outdated": 32,
       "total": 8312,
       "path": "languages/en/en-pirate-test.json",
       "commit": "8a62189ef6ffe403801a81c81dcd375895cef338",
@@ -103,7 +103,7 @@
       "based_on": "",
       "app_version": "2.0.5-beta.5",
       "translated": 7241,
-      "outdated": 0,
+      "outdated": 33,
       "total": 8312,
       "path": "languages/ru/ru.json",
       "commit": "8a62189ef6ffe403801a81c81dcd375895cef338",
@@ -129,7 +129,7 @@
       "based_on": "",
       "app_version": "2.0.5-beta.5",
       "translated": 7547,
-      "outdated": 0,
+      "outdated": 33,
       "total": 8312,
       "path": "languages/tr/turkish.json",
       "commit": "8a62189ef6ffe403801a81c81dcd375895cef338",
