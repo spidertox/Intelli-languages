@@ -21,11 +21,11 @@ tap the language to show the app in it.
 <!-- languages:start -->
 | Language | | Translated | By | File |
 |---|---|---|---|---|
-| Arabic | العربية | 87% | [AbdulAziz-Hatem](https://github.com/AbdulAziz-Hatem) | [ar](languages/ar/ar.json) |
-| Chinese (Simplified) | 简体中文 | 87% | [Zmin](https://github.com/Zmin2003) | [zh-hans](languages/zh-Hans/zh-hans.json) |
+| Arabic | العربية | 86% | [AbdulAziz-Hatem](https://github.com/AbdulAziz-Hatem) | [ar](languages/ar/ar.json) |
+| Chinese (Simplified) | 简体中文 | 86% | [Zmin](https://github.com/Zmin2003) | [zh-hans](languages/zh-Hans/zh-hans.json) |
 | Pirate English (TEST) · Test only, not for use | Pirate Speak | 50% | [AntiGem](https://github.com/Santoshkurmi) | [en-pirate-test](languages/en/en-pirate-test.json) |
 | Russian | Русский | 75% | [kuprizzz](https://github.com/Selyrith) | [ru](languages/ru/ru.json) |
-| Turkish | Türkçe | 79% | [muazzezwq](https://github.com/muazzezwq) | [turkish](languages/tr/turkish.json) |
+| Turkish | Türkçe | 78% | [muazzezwq](https://github.com/muazzezwq) | [turkish](languages/tr/turkish.json) |
 | Vietnamese | Tiếng Việt | 79% | AntiGem AI, [anhthao121](https://github.com/anhthao121) | [vi](languages/vi/vi.json) |
 <!-- languages:end -->
 
